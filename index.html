@@ -116,6 +116,18 @@ section{padding:64px 0}
 
 .bg-ice{background:var(--ice2)}
 
+/* photos */
+.hero-img{margin-top:22px;border-radius:18px;overflow:hidden;box-shadow:0 16px 40px rgba(11,92,171,.14);aspect-ratio:16/9;background:var(--ice)}
+.hero-img img,.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ph{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.ph .im{aspect-ratio:4/3;background:var(--ice)}
+.ph p{padding:12px 14px;font-weight:700;font-size:16px}
+.credit{margin-top:14px;font-size:12px;color:var(--muted)}
+.credit a{color:inherit}
+@media(max-width:960px){.photos{grid-template-columns:repeat(2,1fr)}}
+
+
 /* faults */
 .faults{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .fault{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
@@ -228,6 +240,7 @@ a.card{display:block}
         <li>السعر قبل البدء بالإصلاح</li>
         <li>ضمان على الإصلاح</li>
       </ul>
+      <div class="hero-img"><img src="https://images.unsplash.com/photo-1588854337115-1c67d9247e4d?auto=format&fit=crop&w=900&h=506&q=70" srcset="https://images.unsplash.com/photo-1588854337115-1c67d9247e4d?auto=format&fit=crop&w=600&h=338&q=70 600w, https://images.unsplash.com/photo-1588854337115-1c67d9247e4d?auto=format&fit=crop&w=900&h=506&q=70 900w" sizes="(max-width:900px) 100vw, 600px" width="900" height="506" alt="صيانة ثلاجات سايد باي سايد في المطبخ بجدة" decoding="async"></div>
     </div>
 
     <div class="hero-card">
@@ -280,6 +293,21 @@ a.card{display:block}
     <div><b>قطع غيار مضمونة</b><span>كمبروسرات وثرموستات وبوردات</span></div>
   </div>
 </div>
+
+<!-- PHOTOS -->
+<section id="photos">
+  <div class="wrap">
+    <h2>فني الثلاجات يجيك لحد البيت</h2>
+    <p class="sub">نصلّح الثلاجة في مكانها من غير ما تشيلها، ونقولك العطل والسعر قبل ما نبدأ.</p>
+    <div class="photos">
+      <div class="ph"><div class="im"><img src="https://images.unsplash.com/photo-1625148230889-8195e85aae6b?auto=format&fit=crop&w=480&h=360&q=70" width="480" height="360" alt="فني صيانة ثلاجات بعدّته في جدة" loading="lazy" decoding="async"></div><p>فني صيانة يصلك لباب البيت</p></div>
+      <div class="ph"><div class="im"><img src="https://images.unsplash.com/photo-1571336518494-5877ebd81ca2?auto=format&fit=crop&w=480&h=360&q=70" width="480" height="360" alt="فحص ثلاجة منزلية وتشخيص العطل" loading="lazy" decoding="async"></div><p>كشف العطل في مكان الثلاجة</p></div>
+      <div class="ph"><div class="im"><img src="https://images.unsplash.com/photo-1722603929403-de9e80c46a9a?auto=format&fit=crop&w=480&h=360&q=70" width="480" height="360" alt="ثلاجة مفتوحة أثناء الصيانة" loading="lazy" decoding="async"></div><p>صيانة جميع أنواع الثلاجات</p></div>
+      <div class="ph"><div class="im"><img src="https://images.unsplash.com/photo-1716193696093-9c54b6a290e5?auto=format&fit=crop&w=480&h=360&q=70" width="480" height="360" alt="ثلاجات سايد باي سايد وثلاجات تجارية" loading="lazy" decoding="async"></div><p>ثلاجات كبيرة وتجارية</p></div>
+    </div>
+    <p class="credit">الصور توضيحية من <a href="https://unsplash.com/" target="_blank" rel="noopener nofollow">Unsplash</a>.</p>
+  </div>
+</section>
 
 <!-- SERVICES -->
 <section id="services">
